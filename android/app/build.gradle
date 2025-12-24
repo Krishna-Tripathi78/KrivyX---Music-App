@@ -1,0 +1,28 @@
+apply plugin: "com.android.application"
+apply plugin: "org.jetbrains.kotlin.android"
+apply plugin: "com.facebook.react"
+
+
+android {
+    namespace "com.krivyx.music"
+    compileSdk 34
+    
+    defaultConfig {
+        applicationId "com.krivyx.music"
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+    }
+    
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    // Dependencies will be added by Expo/React Native
+}

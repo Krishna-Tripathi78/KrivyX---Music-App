@@ -1,0 +1,10 @@
+{
+  "android": {
+    "package": "com.anonymous.krivyx"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "bffd52e0-8234-40f7-8045-927916c1a402"
+    }
+  }
+}

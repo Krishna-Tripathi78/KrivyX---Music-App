@@ -1,0 +1,21 @@
+{
+  "name": "krivyx",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "install-deps": "npm install --legacy-peer-deps",
+    "clean": "cd android && ./gradlew clean && cd .."
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "1.23.1",
+
+    "expo": "~54.0.0",
+    "expo-linear-gradient": "~15.0.7",
+    "expo-status-bar": "~2.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5"
+  }
+}
